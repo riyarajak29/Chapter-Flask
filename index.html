@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Todos</h1>
+
+    {% for todo in todos %}
+        <li>{{ todo }}</li>
+    {% endfor %}
+
+    <!-- it means that the form gets submitted then its make the post request, request to the server  -->
+    <form method="POST">
+        <!-- form is secure -->
+        {{ template_from.hidden_tag()}} 
+        <p>
+            {{ template_form.todo.lable()}}
+            {{ template_form.todo()}}
+        </p> 
+    </form>
+</body>
+</html>
